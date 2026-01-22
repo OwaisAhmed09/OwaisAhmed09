@@ -8,7 +8,7 @@
 <h3> I'm Owais Sikander 👋</h3>
 
 <div align="center">
- <img src="https://github.com/codewithowais/codewithowais/blob/master/coding.gif" width="60%" alt="Coding Animation">
+ <img src="https://github.com/codewithowais/codewithowais/blob/master/coding.gif" width="40%" alt="Coding Animation">
 </div>
 
 ---
